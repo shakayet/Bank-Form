@@ -2,6 +2,10 @@ import { User } from '../app/modules/user/user.model';
 import config from '../config';
 import { USER_ROLES } from '../enums/user';
 import { logger } from '../shared/logger';
+import dotenv from 'dotenv';
+
+dotenv.config();
+
 
 const payload = {
   name: 'Administrator',
